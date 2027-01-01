@@ -37,10 +37,10 @@ LOCK TABLES `utilisateurs` WRITE;
 
 INSERT INTO `utilisateurs` (`mail`, `pseudo`, `mdp`)
 VALUES
-	('james.abibamman@gmail.com','james','abib'),
-	('erik.carrero@gmail.com','erik','carrero'),
-	('v.jordan@gmail.com','jordan','verhnes'),
-	('ronan.kielt@gmail.com','ronan','kielt');
+	('alice@example.com','alice','motdepasse1'),
+	('bob@example.com','bob','motdepasse2'),
+	('chloe@example.com','chloe','motdepasse3'),
+	('david@example.com','david','motdepasse4');
 
 /*!40000 ALTER TABLE `utilisateurs` ENABLE KEYS */;
 UNLOCK TABLES;
